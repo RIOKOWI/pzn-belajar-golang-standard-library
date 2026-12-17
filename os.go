@@ -22,11 +22,11 @@ func main() {
 	// rio achyar
 
 
-	hostName, err := os.Hostname()
-	if err == nil {
-		fmt.Println(hostName)
+	hostName, err := os.Hostname() // Hostname() mengembalikan 2 param
+	if err == nil { // jika gak ada error
+		fmt.Println(hostName) // tampilin hostname nya
 	} else {
-		fmt.Println("Error", err.Error())
+		fmt.Println("Error", err.Error()) // jika ada tampilin error nya
 	}
 
 	// PS C:\Users\owi\pzn-belajar-golang-standard-library> go run os.go
