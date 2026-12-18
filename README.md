@@ -162,5 +162,20 @@ contoh di file :
 - [math.go](math.go)
 
 
+---
+
+
+# Package container/list
+## Package container/list
+- Package container/list adalah implementasi struktur data double linked list di Go-Lang
+- [https://golang.org/pkg/container/list/](https://golang.org/pkg/container/list/)
+
+
+## Struktur Data Double Linked List
+- [https://docs.google.com/presentation/d/1w5QbuY3HkWYeDrNVkf1s-xuxxsn50mFYGiKI1a6hfMs/edit?slide=id.g289ef3305ba_0_190#slide=id.g289ef3305ba_0_190](https://docs.google.com/presentation/d/1w5QbuY3HkWYeDrNVkf1s-xuxxsn50mFYGiKI1a6hfMs/edit?slide=id.g289ef3305ba_0_190#slide=id.g289ef3305ba_0_190)
+- head, node, pointer
+
+contoh di file :
+- [container-list.go](container-list.go)
 
 ---
