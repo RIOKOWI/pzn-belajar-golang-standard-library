@@ -7,7 +7,7 @@ import (
 
 func main() {
 	str := []string{"resbob", "adimas", "firdaus", "yo"}; // masukin data ke slices string
-	inte := []int{70, 80, 40, 7, 100, 32}; // masukin data ke slices int
+	inte := []int{70, 80, 40, 7, 100, 32}; // masukin data ke slices int	
 
 	fmt.Println(slices.Min(inte)) // cari nilai paling kecil
 	fmt.Println(slices.Max(inte)) // cari nilai paling besar
