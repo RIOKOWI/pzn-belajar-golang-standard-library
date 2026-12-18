@@ -136,6 +136,31 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [strconv.go](strconv.go)
+
+---
+
+
+# Package math
+## Package math
+- Package math merupakan package yang berisikan constant dan fungsi matematika
+- [https://golang.org/pkg/math/](https://golang.org/pkg/math/)
+
+## Beberapa Function di Package math
+
+
+| Function | Kegunaan |
+|---|---|
+| `math.Round(float64)` | Membulatkan float64 ke bilangan terdekat |
+| `math.Floor(float64)` | Membulatkan float64 ke bawah |
+| `math.Ceil(float64)` | Membulatkan float64 ke atas |
+| `math.Max(float64, float64)` | Mengembalikan nilai float64 paling besar |
+| `math.Min(float64, float64)` | Mengembalikan nilai float64 paling kecil |
+
+
+contoh di file :
+- [math.go](math.go)
+
+
 
 ---
