@@ -288,7 +288,8 @@ contoh di file :
 
 contoh di file :
 - [encode-decode.go](encode-decode.go)
-- []()
+- [csv.go](csv.go) # reader
+- [csv-writer.go](csv-writer.go)
 
 ---
 
