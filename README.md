@@ -320,5 +320,6 @@ contoh di file :
 
 contoh di file :
 - [path.go](path.go)
+- [file-path.go](file-path.go)
 
 ---
