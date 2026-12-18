@@ -196,3 +196,17 @@ contoh di file :
 - [container-ring.go](container-ring.go)
 
 ---
+
+# Package sort
+## Package sort
+
+- Package sort adalah package yang berisikan utilitas untuk proses pengurutan
+- Agar data kita bisa diurutkan, kita harus mengimplementasikan kontrak di interface sort.Interface
+- [https://golang.org/pkg/sort/](https://golang.org/pkg/sort/)
+
+
+
+contoh di file :
+- [sort.go](sort.go)
+
+---
