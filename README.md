@@ -210,3 +210,30 @@ contoh di file :
 - [sort.go](sort.go)
 
 ---
+
+## Package time
+## Package time
+
+- Package time adalah package yang berisikan fungsionalitas untuk management waktu di Go-Lang
+- [https://golang.org/pkg/time/](https://golang.org/pkg/time/)
+
+
+## Beberapa Function di Package time
+
+| Function | Kegunaan |
+|---|---|
+| `time.Now()` | Mendapatkan waktu saat ini |
+| `time.Date(...)` | Membuat objek waktu berdasarkan tanggal dan waktu yang ditentukan |
+| `time.Parse(layout, string)` | Memparsing string menjadi objek waktu (`time.Time`) |
+
+
+## Duration
+- Saat menggunakan tipe data waktu, kadang kita butuh data berupa durasi
+- Package tipe memiliki type Duration, yang sebenarnya adalah alias untuk int64
+- Namun terdapat banyak method yang bisa kita gunakan untuk memanipulasi Duration
+
+
+contoh di file :
+- [time.go](time.go)
+
+---
