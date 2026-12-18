@@ -179,3 +179,20 @@ contoh di file :
 - [container-list.go](container-list.go)
 
 ---
+
+# Package container/ring
+## Package container/ring
+
+- Package container/ring adalah implementasi struktur data circular list
+- Circular list adalah struktur data ring, dimana diakhir element akan kembali ke element awal (HEAD)
+- [https://golang.org/pkg/container/ring/](https://golang.org/pkg/container/ring/)
+
+
+## Struktur Data Circular List
+- [https://docs.google.com/presentation/d/1w5QbuY3HkWYeDrNVkf1s-xuxxsn50mFYGiKI1a6hfMs/edit?slide=id.g289ef3305ba_0_209#slide=id.g289ef3305ba_0_209](https://docs.google.com/presentation/d/1w5QbuY3HkWYeDrNVkf1s-xuxxsn50mFYGiKI1a6hfMs/edit?slide=id.g289ef3305ba_0_209#slide=id.g289ef3305ba_0_209)
+
+
+contoh di file :
+- [container-ring.go](container-ring.go)
+
+---
