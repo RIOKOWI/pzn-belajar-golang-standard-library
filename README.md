@@ -253,3 +253,30 @@ contoh di file :
 - [reflect.go](reflect.go)
 
 ---
+
+
+# Package regexp
+## Package regexp
+
+
+- Package regexp adalah utilitas di Go-Lang untuk melakukan pencarian regular expression
+- Regular expression di Go-Lang menggunakan library C yang dibuat Google bernama RE2
+- [https://github.com/google/re2/wiki/Syntax](https://github.com/google/re2/wiki/Syntax)
+- [https://golang.org/pkg/regexp/](https://golang.org/pkg/regexp/)
+
+
+## Beberapa Function di Package regexp
+
+| Function | Kegunaan |
+|---|---|
+| `regexp.MustCompile(string)` | Membuat objek Regexp dari pola regular expression |
+| `Regexp.MatchString(string) bool` | Mengecek apakah pola Regexp cocok dengan string |
+| `Regexp.FindAllString(string, max)` | Mencari semua string yang cocok dengan pola Regexp hingga jumlah maksimum hasil yang ditentukan |
+
+
+contoh di file :
+- [regexp.go](regexp.go)
+
+---
+
+
