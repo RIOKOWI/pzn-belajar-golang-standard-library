@@ -114,3 +114,28 @@ contoh di file :
 
 ---
 
+# Package strconv
+## Package strconv
+- Sebelumnya kita sudah belajar cara konversi tipe data, misal dari int32 ke int64
+- Bagaimana jika kita butuh melakukan konversi yang tipe datanya berbeda? Misal dari int ke string, atau sebaliknya
+- Hal tersebut bisa kita lakukan dengan bantuan package strconv (string conversion)
+- [https://golang.org/pkg/strconv/](https://golang.org/pkg/strconv/)
+
+
+## Beberapa Function di Package strconv
+
+| Function | Kegunaan |
+|---|---|
+| `strconv.ParseBool(string)` | Mengubah string ke bool |
+| `strconv.ParseFloat(string, bitSize)` | Mengubah string ke float64 |
+| `strconv.ParseInt(string, base, bitSize)` | Mengubah string ke int64 |
+| `strconv.FormatBool(bool)` | Mengubah bool ke string |
+| `strconv.FormatFloat(float, fmt, prec, bitSize)` | Mengubah float64 ke string |
+| `strconv.FormatInt(int, base)` | Mengubah int64 ke string |
+
+
+
+contoh di file :
+- []()
+
+---
