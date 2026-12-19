@@ -358,6 +358,7 @@ contoh di file :
 
 contoh di file :
 - [bufio.go](bufio.go) # reader
+- [bufio-writer.go](bufio-writer.go)
 
 ---
 
