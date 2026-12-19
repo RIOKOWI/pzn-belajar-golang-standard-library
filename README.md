@@ -348,3 +348,30 @@ contoh di file :
 - [csv-writer.go](csv-writer.go) # writer output
 
 ---
+
+# Package bufio 
+## Package bufio 
+
+- Package bufio atau singkatan dari buffered io 
+- Package ini digunakan untuk membuat data IO seperti Reader dan Writer
+- [https://pkg.go.dev/bufio](https://pkg.go.dev/bufio)
+
+contoh di file :
+- [bufio.go](bufio.go) # reader
+
+---
+
+
+
+
+---
+
+# Package Lainnya
+## Package Lainnya
+
+
+- Sebenernya masih ada beberapa package lainnya yang tidak akan dibahas dikelas ini
+- Hal ini dikarenakan package tersebut terlalu kompleks jika harus dibahas dalam 1 chapter, oleh karena itu package-package berikut akan dibahas di kelas tersendiri, seperti :
+- Package Context, Net, Testing, Template, Database, JSON dan Embed
+
+---
