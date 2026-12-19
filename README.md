@@ -380,6 +380,7 @@ contoh di file :
 contoh di file :
 - [file.go](file.go)
 - [assets\go.log](assets\go.log)
+- [assets\read.txt](assets\read.txt)
 
 ---
 

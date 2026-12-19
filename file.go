@@ -37,15 +37,29 @@ func readFile(name string) (string, error) { // buat func baca file dengan param
 	return message, nil
 }
 
+func addToFile(name string, message string) error {
+	file, err := os.OpenFile(name, os.O_RDWR|os.O_APPEND, 0777) // (namefile, flag/method, permission)
+
+	if err != nil {
+		return err
+	}
+	defer file.Close() // tutup file agar tidak ada memory leak
+	file.WriteString(message)
+	return nil
+}
+
 func main() {
 	// createNewFile("assets/go.log", "nge test file manip");
-	read, _ := readFile("assets/read.txt") // call function baca dan isi param nama/path file nya
-	fmt.Println(read);
 
+	// read, _ := readFile("assets/read.txt") // call function baca dan isi param nama/path file nya
+	// fmt.Println(read);
 	// PS C:\Users\owi\pzn-belajar-golang-standard-library> go run file.go
 	// tepak tepok
 	// tepak tepok
 	// pok pok
 	// yak yak
+
+	addToFile("assets/read.txt", "\nrdwr append last line");
+
 
 }
