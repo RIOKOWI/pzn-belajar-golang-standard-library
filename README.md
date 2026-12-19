@@ -362,8 +362,24 @@ contoh di file :
 
 ---
 
+# File Manipulation
+## File Manipulation
+
+- Di package os, terdapat File Management, namun sengaja ditunda pembahasannya, karena kita harus tahu dulu tentang IO
+- Saat kita membuat atau membaca file menggunakan Package os, struct File merupakan implementasi dari io.- Reader dan io.Writer
+- Oleh karena itu, kita bisa melakukan baca dan tulis terhadap File tersebut menggunakan Package io / bufio
+
+## Open File
+
+- Untuk membuat / membaca File, kita bisa menggunakan os.OpenFile(name, flag, permission)
+- name berisikan nama file, bisa absolute atau relative / local
+- flag merupakan penanda file, apakah untuk membaca, menulis, dan lain-lain
+- permission, merupakan permission yang diperlukan ketika membuat file, bisa kita simulasikan disini : [https://chmod-calculator.com/](https://chmod-calculator.com/)
 
 
+contoh di file :
+- [file.go](file.go)
+- [assets\go.log](assets\go.log)
 
 ---
 
