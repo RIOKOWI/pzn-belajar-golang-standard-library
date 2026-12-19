@@ -1,6 +1,9 @@
 package main
 
 import (
+	"bufio"
+	"fmt"
+	"io"
 	"os"
 )
 
@@ -15,6 +18,34 @@ func createNewFile(name string, message string) error {
 	return nil
 }
 
+func readFile(name string) (string, error) { // buat func baca file dengan param nama file return nya string dan error
+	file, err := os.OpenFile(name, os.O_RDONLY, 0666); // variabel buat kasih akses baca file
+	if err != nil {
+		return "", err
+	}
+	defer file.Close() // tutup file
+
+	reader := bufio.NewReader(file); // baca isi file
+	var message string // variabel untuk simpan data isi file
+	for {
+		line, _, err := reader.ReadLine() // baca terus isi file
+		if err == io.EOF { // sampai end of file
+			break // baru berhenti
+		}
+		message += string(line) + "\n" // masukin isi data file nya ke variabel message
+	}
+	return message, nil
+}
+
 func main() {
-	createNewFile("assets/go.log", "nge test file manip");
+	// createNewFile("assets/go.log", "nge test file manip");
+	read, _ := readFile("assets/read.txt") // call function baca dan isi param nama/path file nya
+	fmt.Println(read);
+
+	// PS C:\Users\owi\pzn-belajar-golang-standard-library> go run file.go
+	// tepak tepok
+	// tepak tepok
+	// pok pok
+	// yak yak
+
 }
